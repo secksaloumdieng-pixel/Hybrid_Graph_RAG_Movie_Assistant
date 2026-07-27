@@ -1,0 +1,11 @@
+# Secrets and environment variables
+.env
+
+# Python cache files
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# macOS system files
+.DS_Store
